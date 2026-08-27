@@ -3,6 +3,14 @@
 **CogniMem** is a biologically-inspired neuromorphic computing framework that bridges physical memristive hardware measurements with spiking neural network (SNN) training. Developed at the **Indian Institute of Science Education and Research Thiruvananthapuram (IISER TVM)**, Kerala, India, CogniMem enables device-specific, hardware-aware learning by deriving synaptic plasticity rules directly from real conductance measurements of memristive synaptic devices.
 
 > Copyright of the model is maintained by the developers.
+>
+> **If you use this code, data, or algorithm in your research or project, please cite our work:**
+
+J. Dash, S. Sathyanarayana, M. Sahad E, S. Bej, and B. C. Das, “ Sustainable All-Inorganic Double Perovskite Memristors Enabling Synaptic Learning and Cognitive Emulation.” Small (2026): e11750. [https://doi.org/10.1002/smll.202511750]
+
+M. Sahad E, S. Bej, B. C. Das, Side-Gated Iontronic Memtransistor: A Fast and Energy-Efficient Neuromorphic Building Block. Small 2025, 21, 2408175. [https://doi.org/10.1002/smll.202408175]
+
+P. Saha, S. Bej, and B. C. Das, “ Analog Synaptic Plasticity in 2D Layered Material Iontronic Memtransistors for Brain-Inspired Computing.” Advanced Science (2026): e77150. [https://doi.org/10.1002/advs.77150]
 
 ---
 
